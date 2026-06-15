@@ -38,6 +38,8 @@ This is still being tested. Keep a backup save while tuning closure count, closu
 
 ## Source Code
 
+GitHub: https://github.com/northernst11-bot/RoadConstructionEvents
+
 This source code is released under the MIT License so anyone can use, copy, modify, publish, distribute, sublicense, or sell copies of the mod source. See `LICENSE` for the full license text.
 
 ## Build

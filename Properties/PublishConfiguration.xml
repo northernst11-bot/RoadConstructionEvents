@@ -26,6 +26,9 @@ Road Construction Events adds temporary single-lane construction zones to your c
 This is an early public release. It changes live lane data while a closure is active and restores it when the event ends, when the mod is disabled, and before saving. This version also performs startup cleanup for stale warning icons and orphaned lane closure data from older test builds.
 
 For smoother cities, keep the active closure count low at first, then raise it if your city handles it well.
+
+Source code is available under the MIT License:
+https://github.com/northernst11-bot/RoadConstructionEvents
 	</LongDescription>
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<Screenshot Value="Properties/1.png" />
