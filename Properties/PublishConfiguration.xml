@@ -1,0 +1,52 @@
+<Publish>
+	<ModId Value="142520" />
+	<DisplayName Value="Road Construction Events" />
+	<ShortDescription Value="Adds random single-lane road construction events with cones, barricades, service vehicles, and real traffic detours." />
+	<LongDescription>
+# Road Construction Events
+
+Road Construction Events adds temporary single-lane construction zones to your city. A selected lane is blocked, marked with cones and roadwork signs, and traffic is encouraged to reroute around the closure instead of driving straight through the work area.
+
+## Features
+
+- Random temporary single-lane closures
+- Road-condition weighted placement, so damaged roads are preferred
+- Nearby construction sites can merge into larger linked work zones
+- Cars avoid the closed lane using hard lane restrictions and blocked lane entry paths
+- Cone tapers and straight cone lines that follow the lane
+- Longer full-segment work zones with repair patch visuals
+- Optional temporary alternating signals for one-lane work-zone traffic flow
+- Optional warning icon above active work zones
+- Optional police and road maintenance support vehicles when your city has available service vehicles
+- In-game settings for closure count, duration, cooldown, road selection, traffic behavior, and visuals
+- Save/load safety: active closures are restored before saving and stale closure icons/lane data are cleaned on load
+
+## Notes
+
+This is an early public release. It changes live lane data while a closure is active and restores it when the event ends, when the mod is disabled, and before saving. This version also performs startup cleanup for stale warning icons and orphaned lane closure data from older test builds.
+
+For smoother cities, keep the active closure count low at first, then raise it if your city handles it well.
+	</LongDescription>
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<Screenshot Value="Properties/1.png" />
+	<Screenshot Value="Properties/2.png" />
+	<Screenshot Value="Properties/3.png" />
+	<Screenshot Value="Properties/4.png" />
+	<Screenshot Value="Properties/5.png" />
+	<Tag Value="Code Mod" />
+	<ModVersion Value="0.1.2" />
+	<GameVersion Value="1.5.*" />
+	<ChangeLog>
+Version 0.1.2:
+- Added optional temporary alternating signals for one-lane construction-zone flow.
+- Improved temporary signal visuals and refresh behavior.
+- Improved generated cones, barricades, road-work signs, maintenance truck details, and repair patches.
+- Extended generated work zones across most of the selected road segment.
+- Added stronger entry controls for red-light one-lane approaches.
+- Removed the extra construction-zone speed limit so closures and signals control traffic behavior.
+- Added startup and pre-save cleanup for orphaned construction lane data.
+- Fixed save-time cleanup so saving no longer ends an active construction zone while leaving its warning icon behind.
+- Updated public package metadata for the open-source MIT release.
+	</ChangeLog>
+	<AccessLevel Value="Public" />
+</Publish>

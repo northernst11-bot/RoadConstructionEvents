@@ -1,0 +1,45 @@
+<Publish>
+	<DisplayName Value="Road Construction Smart Repairs" />
+	<ShortDescription Value="A road-condition based version of Road Construction Events with larger merged work zones." />
+	<LongDescription>
+# Road Construction Smart Repairs
+
+This is a separate smart-repair version of Road Construction Events, so players can keep using the original mod if they prefer random construction events.
+
+Road Construction Smart Repairs creates temporary single-lane construction zones, but chooses roads based on road wear and condition instead of pure randomness. Nearby construction candidates can merge into larger work zones so road work feels more like a real repair project.
+
+## Features
+
+- Prioritizes worn or damaged roads when starting new construction
+- Merges nearby construction sites into larger repair zones
+- Single-lane closures with cones, barricades, roadwork signs, and road damage visuals
+- Cars avoid closed lanes using hard lane restrictions and blocked lane entry paths
+- Optional warning icon above active work zones
+- Optional police and road maintenance support vehicles when your city has available service vehicles
+- Temporary alternating traffic lights for small two-way road work zones
+- Save safety: active closures are restored before the game writes save data
+
+## Notes
+
+The emergency vehicle corridor experiment was removed from this version for stability. This mod focuses on construction and road repair behavior.
+
+This is an early public release. It changes live lane data while a closure is active and restores it when the event ends, when the mod is disabled, and before saving.
+	</LongDescription>
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<Screenshot Value="Properties/1.png" />
+	<Screenshot Value="Properties/2.png" />
+	<Screenshot Value="Properties/3.png" />
+	<Screenshot Value="Properties/4.png" />
+	<Screenshot Value="Properties/5.png" />
+	<Tag Value="Code Mod" />
+	<ModVersion Value="0.1.0" />
+	<GameVersion Value="1.5.*" />
+	<ChangeLog>
+Initial secondary release:
+- Creates a separate Smart Repairs variant so the original random version remains available.
+- Chooses construction sites using road and lane condition wear.
+- Merges nearby worn roads into larger construction projects.
+- Removes unfinished emergency vehicle corridor settings from the UI.
+	</ChangeLog>
+	<AccessLevel Value="Public" />
+</Publish>

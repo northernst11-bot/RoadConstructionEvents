@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+
+*.user
+*.suo
+*.csproj.user
+*.tmp
+*.log
+
+.vs/
+.vscode/

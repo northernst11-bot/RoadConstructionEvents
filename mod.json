@@ -1,0 +1,9 @@
+{
+  "id": "RoadConstructionEvents",
+  "displayName": "Road Construction Events",
+  "author": "stoot",
+  "version": "0.1.2",
+  "description": "Random single-lane road construction events with cones, barricades, support vehicles, traffic detours, and optional temporary alternating signals.",
+  "isCodeMod": true,
+  "dependencies": []
+}
