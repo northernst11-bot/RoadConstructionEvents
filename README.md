@@ -46,6 +46,4 @@ This source code is released under the MIT License so anyone can use, copy, modi
 
 Build the code mod with the bundled SDK:
 
-```powershell
-& 'C:\Users\stoot\OneDrive\Documents\New project\tools\dotnet-sdk\dotnet.exe' build 'C:\Users\stoot\OneDrive\Documents\New project\RoadConstructionEvents_src\RoadConstructionEvents\RoadConstructionEvents.csproj' -c Release
-```
+
